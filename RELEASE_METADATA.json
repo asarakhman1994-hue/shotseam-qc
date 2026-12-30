@@ -1,0 +1,22 @@
+{
+  "name": "shotseam-qc",
+  "version": "0.3.0rc3",
+  "release_status": "release_candidate",
+  "license_spdx": "MIT",
+  "license_file": "LICENSE",
+  "language": "Python",
+  "python_requires": ">=3.10",
+  "runtime_python_dependencies": [],
+  "external_tools": [
+    "ffmpeg",
+    "ffprobe"
+  ],
+  "entrypoints": [
+    "python -B seam_cli.py LEFT RIGHT",
+    "python -B seam_cli.py timeline CLIP",
+    "python -B build_zipapp.py shotseam.pyz"
+  ],
+  "repository": "https://github.com/asarakhman1994-hue/shotseam-qc",
+  "third_party_media_included": false,
+  "hosted_ci_verified": false
+}

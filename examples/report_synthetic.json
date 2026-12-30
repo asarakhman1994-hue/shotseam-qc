@@ -1,0 +1,103 @@
+{
+  "schema": "shotseam-rgb-0.3",
+  "intent": "continuous",
+  "verdict": "REVIEW_RECOMMENDED",
+  "flags": [
+    "CHROMA_DISCONTINUITY"
+  ],
+  "luma": {
+    "seam_mad": 0.0,
+    "within_median_mad": 0.0,
+    "threshold": 9.0
+  },
+  "chroma": {
+    "seam_mad": 127.5,
+    "within_median_mad": 0.0,
+    "threshold": 12,
+    "candidate": true
+  },
+  "translation": {
+    "seam": {
+      "state": "UNKNOWN_LOW_TEXTURE"
+    },
+    "baseline_sample_count": 0,
+    "within_median": null,
+    "threshold": null,
+    "candidate": null,
+    "timing_compatible": true,
+    "geometry_compatible": true
+  },
+  "edge_spread": {
+    "log_ratio": null,
+    "threshold": null,
+    "candidate": null
+  },
+  "identical_boundary": false,
+  "repeated_boundary_candidate": false,
+  "before_samples": 6,
+  "after_samples": 6,
+  "before_edge_sha256": "ba1897db6a16522aca021433abf095ed845bacf941a6257e4b9a33ce98b85f45",
+  "after_edge_sha256": "313ebba4d8ea0c17e35218392ceefdd5bc39df61711f1f6e268c39a4d3298d88",
+  "measurement_coverage": {
+    "luma": "MEASURED",
+    "chroma": "MEASURED",
+    "translation": "UNKNOWN",
+    "edge_spread": "UNKNOWN"
+  },
+  "automatic_approval": false,
+  "automatic_trim": false,
+  "external_actions": 0,
+  "limitations": [
+    "64x64 approximation and 32x32 integer translation are coarse image signals; not object tracking, identity or camera proof.",
+    "Movement, scene scale, exposure, occlusion and intentional transitions can produce flags. UNKNOWN is not a pass.",
+    "Synthetic-only calibration; real footage performance and audio continuity are not verified.",
+    "Repeated frames can be deliberate holds; never remove automatically."
+  ],
+  "sampling": {
+    "before": {
+      "decoded_native_frames": 6,
+      "selected_consecutive_frames": 6,
+      "edge": "end",
+      "sampling": "native_passthrough",
+      "limit": 96,
+      "timing": {
+        "state": "STABLE_NATIVE_INTERVALS",
+        "median_seconds": 0.125,
+        "intervals": 5
+      },
+      "geometry": {
+        "duration_seconds": 2.0,
+        "duration_source": "container",
+        "video_start_offset_seconds": 0.0,
+        "width": 64,
+        "height": 64,
+        "display_aspect_ratio": 1.0,
+        "display_rotation_degrees": 0
+      }
+    },
+    "after": {
+      "decoded_native_frames": 6,
+      "selected_consecutive_frames": 6,
+      "edge": "start",
+      "sampling": "native_passthrough",
+      "limit": 96,
+      "timing": {
+        "state": "STABLE_NATIVE_INTERVALS",
+        "median_seconds": 0.125,
+        "intervals": 5
+      },
+      "geometry": {
+        "duration_seconds": 2.0,
+        "duration_source": "container",
+        "video_start_offset_seconds": 0.0,
+        "width": 64,
+        "height": 64,
+        "display_aspect_ratio": 1.0,
+        "display_rotation_degrees": 0
+      }
+    },
+    "translation_timing_compatible": true,
+    "geometry_compatible": true,
+    "notes": "Consecutive native frames; no resampling duplicates. Geometric candidates withheld if display aspect ratios differ or are unknown; translation also requires compatible observed timing. Exact inter-clip elapsed time is unknown."
+  }
+}

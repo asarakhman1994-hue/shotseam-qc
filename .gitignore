@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+DEMO_*/
+*.pyz
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.env
